@@ -1,0 +1,6 @@
+
+- `npm install` — установка зависимостей
+- `npm run dev` — запуск локального сервера
+- `npm run build` — сборка проекта
+
+https://krxwl.github.io/mesto-production/
